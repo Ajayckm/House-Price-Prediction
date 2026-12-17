@@ -1,1 +1,14 @@
-
+numpy
+pandas
+scipy
+scikit-learn==1.8.0
+catboost==1.2.10
+xgboost==3.4.1
+lightgbm==4.7.0
+joblib
+matplotlib
+seaborn
+requests
+kagglehub==1.0.3
+gradio==6.33.1
+jupyter
