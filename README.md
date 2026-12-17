@@ -103,36 +103,8 @@ The Gradio application provides five main sections:
 
 The application supports individual property estimation, batch processing, prediction intervals and historical market analysis.
 
-## Repository Structure
 
-```text
-Business-Project-in-Big-Data-AI/
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── notebooks/
-│   └── Ames_Housing_Price_Prediction.ipynb
-│
-├── reports/
-│   ├── M516_Business_Project_Report.docx
-│   └── Supporting_Metrics_and_Market_Analysis.docx
-│
-├── docs/
-│   └── architecture.md
-│
-├── models/
-│   └── README.md
-│
-├── outputs/
-│   └── README.md
-│
-├── screenshots/
-│   └── README.md
-│
-└── tests/
-    └── README.md
+
 ```
 
 ## Installation and Execution
